@@ -127,6 +127,121 @@
     }
   },
   {
+    "id": "fundraising-managers",
+    "domain": "business",
+    "contentLanguage": "fr",
+    "title": "Gestionnaires de collecte de fonds",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Planifier, diriger ou coordonner des activités pour solliciter et maintenir des fonds pour des projets spéciaux ou des organismes à but non lucratif.",
+    "detailedDescription": "Planifier, diriger ou coordonner des activités pour solliciter et maintenir des fonds pour des projets spéciaux ou des organismes à but non lucratif.",
+    "responsibilities": [
+      "Élaborer des stratégies pour encourager les contributions nouvelles ou accrues.",
+      "Gérer les budgets de collecte de fonds.",
+      "Élaborer des plans d'activités de collecte de fonds qui maximisent la participation ou les contributions et réduisent les coûts.",
+      "Planifiez et dirigez des événements spéciaux pour la collecte de fonds, comme les enchères silencieuses, les danses, les événements de golf ou les promenades.",
+      "Établir des objectifs pour solliciter des fonds, élaborer des politiques de collecte et de sauvegarde des contributions et coordonner le décaissement des fonds.",
+      "Établir et maintenir des relations de travail efficaces avec les clients, les fonctionnaires et les représentants des médias et utiliser ces relations pour créer de nouvelles possibilités de financement.",
+      "Compiler ou élaborer des documents à soumettre à des organismes subventionnaires ou à d'autres organismes de financement.",
+      "Communiquez avec les représentants des entreprises, les représentants du gouvernement ou les dirigeants communautaires pour les sensibiliser aux causes, aux activités ou aux besoins organisationnels.",
+      "Mener des recherches pour déterminer les objectifs, la valeur nette, les antécédents de dons de bienfaisance ou d'autres données relatives aux donateurs potentiels, aux investisseurs potentiels ou aux marchés de donateurs généraux.",
+      "Rédigez des communiqués de presse intéressants et efficaces, préparez des informations pour les trousses multimédias, et développez et maintenez des pages Web sur Internet ou intranet.",
+      "Formuler des politiques et des procédures relatives aux programmes de financement.",
+      "Attribuer, superviser et examiner les activités du personnel de collecte de fonds.",
+      "Évaluer les programmes de publicité et de promotion afin de les rendre compatibles avec les activités de financement.",
+      "Concevoir et éditer des publications promotionnelles, comme des brochures.",
+      "Activités directes d'organismes, d'établissements ou de ministères externes qui élaborent et mettent en oeuvre des stratégies et des programmes de financement.",
+      "Produire des films et d'autres produits vidéo, réglementer leur distribution et exploiter une bibliothèque de films.",
+      "Gérer les activités de gérance pour maintenir le lien avec les donateurs."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "bachelors",
+        "masters",
+        "other"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "team",
+      "office",
+      "hazardous",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 66,
+        "importance": 0.66
+      },
+      "creative": {
+        "target": 62,
+        "importance": 0.62
+      },
+      "communication": {
+        "target": 84,
+        "importance": 0.84
+      },
+      "social": {
+        "target": 60,
+        "importance": 0.6
+      },
+      "leadership": {
+        "target": 45,
+        "importance": 0.45
+      },
+      "practical": {
+        "target": 7,
+        "importance": 0.1
+      },
+      "adaptability": {
+        "target": 79,
+        "importance": 0.79
+      },
+      "technology": {
+        "target": 33,
+        "importance": 0.33
+      },
+      "motivation": {
+        "target": 69,
+        "importance": 0.69
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "experienced"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 75130,
+        "midLevel": 125470,
+        "seniorLevel": 222350,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "11-2033",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes11-2033.htm"
+    }
+  },
+  {
     "id": "marketing-manager",
     "domain": "business",
     "contentLanguage": "fr",
@@ -474,6 +589,125 @@
     }
   },
   {
+    "id": "electricians",
+    "domain": "construction",
+    "contentLanguage": "fr",
+    "title": "Électriciens",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Installer, entretenir et réparer le câblage, l'équipement et les installations électriques.",
+    "detailedDescription": "Installer, entretenir et réparer le câblage, l'équipement et les installations électriques. Veiller à ce que le travail soit conforme aux codes pertinents. Peut installer ou entretenir des feux de rue, des systèmes d'interphone ou des systèmes de commande électrique.",
+    "responsibilities": [
+      "Préparer des croquis ou suivre des plans pour déterminer l'emplacement du câblage ou de l'équipement et assurer la conformité aux codes de construction et de sécurité.",
+      "Placer le conduit, les tuyaux ou les tubes, à l'intérieur des cloisons, des murs ou d'autres zones cachées, et tirer les fils ou câbles isolés à travers le conduit pour compléter les circuits entre les boîtes.",
+      "Travaux à partir d'échelles, d'échafaudages ou de toits pour installer, entretenir ou réparer des câbles électriques, des équipements ou des installations.",
+      "Utilisez une variété d'outils ou d'équipements, comme les équipements de construction électrique, les appareils de mesure, les outils électriques et les équipements d'essai, comme les oscilloscopes, les ampèremètres ou les lampes d'essai.",
+      "Assemblez, installez, testez ou maintenez le câblage, l'équipement, les appareils, les appareils ou les appareils électriques ou électroniques, à l'aide d'outils à main ou d'outils électriques.",
+      "Connectez les fils aux disjoncteurs, transformateurs ou autres composants.",
+      "Maintenir la licence d'électricien ou la carte d'identité actuelle pour respecter les règlements gouvernementaux.",
+      "Planifier et installer le câblage, l'équipement ou les installations électriques, selon les spécifications du travail et les codes locaux.",
+      "Diriger ou former les travailleurs à installer, entretenir ou réparer le câblage, l'équipement ou les installations électriques.",
+      "Tester les systèmes électriques ou la continuité des circuits dans le câblage, l'équipement ou les installations électriques, au moyen d'appareils d'essai tels que les ohmmètres, les voltmètres ou les oscilloscopes, pour assurer la compatibilité et la sécurité du système.",
+      "Diagnostiquer les systèmes, les appareils ou les composants en utilisant l'équipement d'essai et les outils à main pour localiser la cause d'une panne et corriger le problème.",
+      "Inspecter les systèmes, l'équipement ou les composants électriques afin de déceler les dangers, les défauts ou la nécessité de les régler ou de les réparer, et d'assurer la conformité aux codes.",
+      "Installer les câbles d'alimentation au sol et brancher les câbles d'alimentation à des équipements tels que les moteurs.",
+      "Conseiller la direction sur la question de savoir si la poursuite de l'exploitation du matériel peut être dangereuse.",
+      "Réparation ou remplacement du câblage, de l'équipement ou des accessoires, à l'aide d'outils à main ou d'outils électriques.",
+      "Construisez ou fabriquez des pièces, à l'aide d'outils manuels, selon les spécifications.",
+      "Fournir des esquisses préliminaires ou des estimations de coûts pour les matériaux ou les services.",
+      "Exécuter des fonctions de gestion d'entreprise, comme tenir des dossiers ou des dossiers, préparer des rapports ou commander des fournitures ou du matériel.",
+      "Fixation de petites boîtes en métal ou en plastique aux murs pour abriter des interrupteurs ou des prises électriques.",
+      "Effectuer des tâches exigeantes sur le plan physique, comme creuser des tranchées pour poser un conduit ou déplacer ou soulever des objets lourds.",
+      "Fournir de l'aide en cas d'urgence en exploitant des projecteurs ou des générateurs, en plaçant des fusées éclairantes ou en conduisant des véhicules nécessaires."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "high_school",
+        "vocational",
+        "other"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "hazardous",
+      "team",
+      "office",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 70,
+        "importance": 0.7
+      },
+      "creative": {
+        "target": 69,
+        "importance": 0.69
+      },
+      "communication": {
+        "target": 91,
+        "importance": 0.91
+      },
+      "social": {
+        "target": 63,
+        "importance": 0.63
+      },
+      "leadership": {
+        "target": 64,
+        "importance": 0.64
+      },
+      "practical": {
+        "target": 62,
+        "importance": 0.62
+      },
+      "adaptability": {
+        "target": 84,
+        "importance": 0.84
+      },
+      "technology": {
+        "target": 20,
+        "importance": 0.2
+      },
+      "motivation": {
+        "target": 33,
+        "importance": 0.33
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "intermediate"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 42640,
+        "midLevel": 63190,
+        "seniorLevel": 108510,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "47-2111",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes47-2111.htm"
+    }
+  },
+  {
     "id": "art-directors",
     "domain": "creative",
     "contentLanguage": "fr",
@@ -482,25 +716,25 @@
       "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
       "Source : U.S. Bureau of Labor Statistics."
     ],
-    "shortDescription": "Formuler des concepts de conception et des approches de présentation pour les productions visuelles et les médias, comme la presse écrite, la radiodiffusion, la vidéo et le film.",
-    "detailedDescription": "Formuler des concepts de conception et des approches de présentation pour les productions visuelles et les médias, comme la presse écrite, la radiodiffusion, la vidéo et le film. Travailleurs directs engagés dans l'art ou la mise en page.",
+    "shortDescription": "Formuler des concepts de conception et des approches de présentation pour les productions visuelles et les médias, comme la presse écrite, la radiodiffusion, la vidéo et le cinéma.",
+    "detailedDescription": "Formuler des concepts de conception et des approches de présentation pour les productions visuelles et les médias, comme la presse écrite, la radiodiffusion, la vidéo et le cinéma. Travailleurs directs engagés dans l'art ou la mise en page.",
     "responsibilities": [
-      "Travailler avec les directeurs créatifs pour développer des solutions de conception.",
+      "Travailler avec des directeurs créatifs pour développer des solutions de conception.",
       "Présenter la présentation finale aux clients pour approbation.",
       "Gérer ses propres comptes et projets, en respectant les exigences budgétaires et de programmation.",
       "Conférencier avec des chefs de département de création, d'art, de rédaction ou de production pour discuter des besoins des clients et des concepts de présentation et coordonner les activités créatives.",
-      "Communiquer avec les clients pour déterminer les objectifs, le budget, l'information de base et les approches, les styles et les techniques de présentation.",
+      "Conférez-vous aux clients pour déterminer les objectifs, le budget, l'information de base et les approches, les styles et les techniques de présentation.",
       "Formuler la conception de la mise en page ou l'approche de présentation de base et spécifier les détails matériels, tels que le style et la taille du type, les photographies, les graphiques, l'animation, la vidéo et le son.",
       "Examiner et approuver les documents d'art, les copies et les épreuves des copies imprimées élaborées par les fonctionnaires.",
-      "Créer des illustrations personnalisées ou d'autres éléments graphiques.",
+      "Créez des illustrations personnalisées ou d'autres éléments graphiques.",
       "Assister à des séances de photos et d'impression pour s'assurer que les produits nécessaires sont obtenus.",
       "Examiner les documents illustratifs pour déterminer s'ils sont conformes aux normes et aux spécifications.",
       "Embaucher, former et diriger le personnel qui développe des concepts de conception dans des plans d'art ou qui prépare des plans pour l'impression.",
       "Étudier les tendances actuelles et les nouvelles technologies, comme les techniques de production d'impression, les logiciels et les tendances en matière de conception.",
       "Marquer, coller et compléter les mises en page et écrire des instructions de typographie pour préparer les matériaux pour la composition ou l'impression.",
       "Conceptualisez et aidez à concevoir des interfaces pour les jeux, produits et appareils multimédias.",
-      "Préparer des storyboards détaillés montrant la séquence et le moment de développement de l'histoire pour la production télévisuelle.",
-      "Négocier avec les imprimeurs et les estimateurs pour déterminer quels services seront offerts."
+      "Préparer des storyboards détaillés montrant la séquence et le moment du développement de l'histoire pour la production télévisuelle.",
+      "Négocier avec les imprimeurs et les estimateurs pour déterminer les services qui seront offerts."
     ],
     "skills": [
       "Esprit critique",
@@ -1698,33 +1932,33 @@
       "Source : U.S. Bureau of Labor Statistics."
     ],
     "shortDescription": "Appliquer les connaissances en ingénierie, biologie, chimie, informatique et principes biomécaniques à la conception, au développement et à l'évaluation des systèmes et produits biologiques, agricoles et de santé, tels que les organes artificiels...",
-    "detailedDescription": "Appliquer la connaissance de l'ingénierie, de la biologie, de la chimie, de l'informatique et des principes biomécaniques à la conception, au développement et à l'évaluation des systèmes et produits biologiques, agricoles et de santé, tels que les organes artificiels, les prothèses, l'instrumentation, les systèmes d'information médicale et les systèmes de gestion et de prestation des soins de santé.",
+    "detailedDescription": "Appliquer les connaissances en ingénierie, biologie, chimie, informatique et principes biomécaniques à la conception, au développement et à l'évaluation des systèmes et produits biologiques, agricoles et de santé, tels que les organes artificiels, les prothèses, l'instrumentation, les systèmes d'information médicale et les systèmes de gestion et de prestation de soins de santé.",
     "responsibilities": [
       "Évaluer la sécurité, l'efficience et l'efficacité du matériel biomédical.",
       "Préparer des rapports techniques, des documents sommaires de données ou des articles de recherche pour la publication scientifique, les présentations réglementaires ou les demandes de brevet.",
       "Concevoir ou développer des instruments, des équipements ou des procédures médicaux de diagnostic ou cliniques, en utilisant les principes de l'ingénierie et des sciences biocomportementales.",
       "Mener des recherches, avec les scientifiques de la vie, les chimistes et les médecins, sur les aspects techniques des systèmes biologiques des humains et des animaux.",
       "Adapter ou concevoir du matériel informatique ou des logiciels à des fins médicales.",
-      "Tenir à jour des bases de données sur les caractéristiques ou les résultats des expériences.",
+      "Tenir des bases de données sur les caractéristiques ou les résultats des expériences.",
       "Élaborer des modèles ou des simulations statistiques à l'aide de logiciels statistiques ou de modélisation.",
       "Lisez la littérature scientifique ou commerciale actuelle pour vous tenir au courant des progrès scientifiques, industriels ou technologiques.",
       "Gérer les équipes d'ingénieurs en créant des calendriers, en suivant l'inventaire, en créant ou en utilisant des budgets ou en surveillant les obligations contractuelles ou les échéances.",
       "Élaborer des modèles ou des simulations informatiques de systèmes biocomportementaux humains afin d'obtenir des données pour mesurer ou contrôler les processus de vie.",
-      "Concevoir ou effectuer des expérimentations de suivi, à partir de données générées, pour atteindre les objectifs établis du processus.",
+      "Concevoir ou effectuer des expérimentations de suivi, à partir de données produites, pour atteindre les objectifs établis en matière de processus.",
       "Écrire des documents décrivant les protocoles, les politiques, les normes d'utilisation, d'entretien et de réparation du matériel médical.",
       "Communiquer avec les autorités de bioréglementation en ce qui concerne les responsabilités en matière de licence ou de conformité.",
       "Élaborer des méthodes pour transférer les procédures ou les processus biologiques des laboratoires à la production manufacturière à l'échelle commerciale.",
-      "Collaborer avec le personnel de la fabrication ou de l'assurance de la qualité pour préparer les spécifications du produit ou les fiches de sécurité, les procédures d'exploitation normalisées, les manuels d'utilisation ou les rapports de qualification et de validation.",
+      "Collaborer avec le personnel chargé de la fabrication ou de l'assurance de la qualité pour préparer les spécifications du produit ou les fiches de sécurité, les procédures d'exploitation normalisées, les manuels d'utilisation ou les rapports de qualification et de validation.",
       "Recherche de nouveaux matériaux à utiliser pour les produits, comme les organes artificiels implantés.",
       "Préparer des plans de projet pour l'amélioration de l'équipement ou des installations, y compris des échéanciers, des estimations budgétaires ou des demandes de dépenses en immobilisations.",
-      "Consulter des chimistes ou des biologistes pour développer ou évaluer de nouvelles technologies.",
+      "Consulter les chimistes ou les biologistes pour élaborer ou évaluer de nouvelles technologies.",
       "Conférencier avec le personnel de recherche et de fabrication biologique pour assurer la compatibilité de la conception et de la production.",
       "Recommander des formules de processus, des instruments ou des spécifications d'équipement, en fonction des résultats de l'expérimentation sur banc ou pilote.",
       "Communiquer avec les fournisseurs au sujet de la conception ou des spécifications de l'équipement de bioproduction, de l'instrumentation ou des matériaux.",
-      "Former les cliniciens et les autres membres du personnel à l'utilisation appropriée de l'équipement ou à leur fournir des services.",
+      "Mener des activités de formation ou de prestation de services pour sensibiliser les cliniciens et autres membres du personnel à l'utilisation appropriée de l'équipement.",
       "Conseiller les administrateurs des hôpitaux sur la planification, l'acquisition et l'utilisation du matériel médical.",
       "Analyser les nouvelles procédures médicales pour prévoir les résultats probables.",
-      "Concevoir et fournir des technologies, comme des prothèses, pour aider les personnes handicapées.",
+      "Concevoir et livrer des technologies, comme des prothèses, pour aider les personnes handicapées.",
       "Conseiller le personnel de fabrication sur les problèmes de fermentation, de filtration ou d'autres procédés de bioproduction.",
       "Examiner les procédés de fabrication existants pour déterminer les possibilités d'amélioration du rendement ou de réduction de la variation des procédés.",
       "Élaborer des processus de biorestauration pour réduire la pollution, protéger l'environnement ou traiter les déchets.",
@@ -1927,6 +2161,120 @@
     }
   },
   {
+    "id": "civil-engineers",
+    "domain": "engineering",
+    "contentLanguage": "fr",
+    "title": "Ingénieurs civils",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Exécuter des tâches d'ingénierie dans la planification, la conception et la supervision de la construction et de l'entretien de structures et d'installations de construction, telles que routes, chemins de fer, aéroports, ponts, ports, canaux, barrages, projets d'irrigation, pipelines...",
+    "detailedDescription": "Exécuter des tâches d'ingénierie dans la planification, la conception et la supervision de la construction et de l'entretien de bâtiments et d'installations, comme les routes, les chemins de fer, les aéroports, les ponts, les ports, les chenaux, les barrages, les projets d'irrigation, les pipelines, les centrales électriques et les réseaux d'aqueduc et d'égout.",
+    "responsibilities": [
+      "Diriger les activités d'ingénierie, assurer le respect de l'environnement, de la sécurité ou d'autres règlements gouvernementaux.",
+      "Gérer et diriger les activités de construction, d'exploitation ou d'entretien sur le site du projet.",
+      "Inspecter les sites de projet pour surveiller les progrès et assurer la conformité aux spécifications de conception et aux normes de sécurité ou d'assainissement.",
+      "Calculer les exigences de charge et de qualité, les débits d'eau ou les facteurs de contrainte du matériau pour déterminer les spécifications de conception.",
+      "Planifier et concevoir des systèmes ou des structures hydrauliques, au moyen d'outils de conception ou de dessin assistés par ordinateur.",
+      "Fournir des conseils techniques au personnel industriel ou de gestion concernant la conception, la construction, les modifications de programmes ou les réparations structurelles.",
+      "Analyser les rapports d'arpentage, les cartes, les dessins, les plans, la photographie aérienne ou d'autres données topographiques ou géologiques.",
+      "Diriger ou participer à l'arpentage des installations ou établir des points de référence, des grades ou des élévations pour guider la construction.",
+      "Estimer les quantités et le coût des matériaux, de l'équipement ou du travail pour déterminer la faisabilité du projet.",
+      "Préparer ou présenter des rapports publics sur des sujets tels que les propositions de soumissions, les actes, les énoncés d'impact environnemental ou les descriptions de biens et d'emprises.",
+      "Concevoir des structures civiles écoénergétiques.",
+      "Tester les sols ou les matériaux pour déterminer l'adéquation et la résistance des fondations, du béton, de l'asphalte ou de l'acier.",
+      "Identifier les risques environnementaux et élaborer des stratégies de gestion des risques pour les projets de génie civil.",
+      "Mener des études sur les modes de circulation ou les conditions environnementales pour cerner les problèmes d'ingénierie et évaluer l'impact potentiel du projet.",
+      "Élaborer ou mettre en oeuvre des solutions techniques pour nettoyer les accidents industriels ou d'autres sites contaminés.",
+      "Concevoir ou concevoir des systèmes pour éliminer efficacement les déchets chimiques, biologiques ou autres déchets toxiques.",
+      "Utiliser la technologie des drones pour l'arpentage, l'inspection et le suivi des projets d'infrastructure."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "bachelors",
+        "masters"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "team",
+      "office",
+      "hazardous",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 78,
+        "importance": 0.78
+      },
+      "creative": {
+        "target": 64,
+        "importance": 0.64
+      },
+      "communication": {
+        "target": 82,
+        "importance": 0.82
+      },
+      "social": {
+        "target": 43,
+        "importance": 0.43
+      },
+      "leadership": {
+        "target": 61,
+        "importance": 0.61
+      },
+      "practical": {
+        "target": 14,
+        "importance": 0.14
+      },
+      "adaptability": {
+        "target": 79,
+        "importance": 0.79
+      },
+      "technology": {
+        "target": 44,
+        "importance": 0.44
+      },
+      "motivation": {
+        "target": 53,
+        "importance": 0.53
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "experienced"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 68240,
+        "midLevel": 100840,
+        "seniorLevel": 163220,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "17-2051",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes17-2051.htm"
+    }
+  },
+  {
     "id": "medical-doctor",
     "domain": "healthcare",
     "contentLanguage": "fr",
@@ -1962,7 +2310,8 @@
         "doctorate"
       ],
       "fields": [],
-      "alternativePaths": []
+      "alternativePaths": [],
+      "notes": "Parcours universitaire long et sélectif : études de médecine (6-7 ans) + internat (3-5 ans selon spécialité) + thèse. En France : PACES/PASS/LAS → DFASM (6 ans) → ECN → Internat (3-5 ans) → DES. Aux USA : Pre-med (4 ans) + Medical School (4 ans) + Residency (3-7 ans) + Fellowship optionnel. Reconnaissance internationale variable selon accords bilatéraux."
     },
     "workEnvironments": [
       "team",
@@ -2044,9 +2393,9 @@
       "Rédiger ou communiquer oralement les résultats de la recherche à la communauté scientifique, aux producteurs et au public.",
       "Élaborer de meilleures pratiques en matière d'alimentation, de logement, d'assainissement ou de lutte contre les parasites et les maladies des animaux.",
       "Conseiller les producteurs sur l'amélioration des produits et des techniques susceptibles d'accroître leurs efforts de production animale.",
-      "Mener des recherches sur l'alimentation, l'élevage ou la gestion des animaux pour améliorer les produits ou les procédés.",
+      "Mener des recherches sur l'alimentation, la reproduction ou la gestion des animaux afin d'améliorer les produits ou les procédés.",
       "Étudier les effets des pratiques de gestion, des méthodes de transformation, des aliments pour animaux ou des conditions environnementales sur la qualité et la quantité des produits animaux, tels que les œufs et le lait.",
-      "Recherche et contrôle des pratiques de sélection et de reproduction des animaux pour accroître l'efficacité de la production et améliorer la qualité des animaux.",
+      "Recherche et contrôle des pratiques de sélection et d'élevage des animaux pour accroître l'efficacité de la production et améliorer la qualité des animaux.",
       "Déterminer la composition génétique des populations animales et l'héritabilité des caractères en utilisant les principes de la génétique.",
       "Animaux de race croisée ayant des souches existantes ou des souches croisées pour obtenir de nouvelles combinaisons de caractéristiques souhaitables."
     ],
@@ -2137,7 +2486,7 @@
   {
     "id": "biochemists-and-biophysicists",
     "domain": "science",
-    "contentLanguage": "fr",
+    "contentLanguage": "en",
     "title": "Biochimistes et biophysiciens",
     "attribution": [
       "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
@@ -2256,6 +2605,129 @@
     }
   },
   {
+    "id": "biostatisticians",
+    "domain": "science",
+    "contentLanguage": "fr",
+    "title": "Biostatisticiens",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Développer et appliquer la théorie et les méthodes biostatistiques à l'étude des sciences de la vie.",
+    "detailedDescription": "Développer et appliquer la théorie et les méthodes biostatistiques à l'étude des sciences de la vie.",
+    "responsibilities": [
+      "Tirer des conclusions ou faire des prédictions, à partir de résumés de données ou d'analyses statistiques.",
+      "Analyser les données cliniques ou d'enquête en utilisant des approches statistiques telles que l'analyse longitudinale, la modélisation à effet mixte, les analyses de régression logistique et les techniques de construction de modèles.",
+      "Rédiger des plans d'analyse détaillés et des descriptions des analyses et des résultats pour les protocoles de recherche ou les rapports.",
+      "Calculer les besoins en taille de l'échantillon pour les études cliniques.",
+      "Lisez la littérature actuelle, assistez à des réunions ou à des conférences et discutez avec vos collègues pour vous tenir au courant des développements méthodologiques ou conceptuels dans des domaines comme la biostatistique, la pharmacologie, les sciences de la vie et les sciences sociales.",
+      "Concevoir des études de recherche en collaboration avec des médecins, des chercheurs en sciences de la vie ou d'autres professionnels.",
+      "Préparer des tableaux et des graphiques pour présenter les données ou les résultats cliniques.",
+      "Écrivez un code de programme pour analyser les données avec un logiciel d'analyse statistique.",
+      "Fournir une consultation biostatistique aux clients ou aux collègues.",
+      "Examiner les protocoles de recherche clinique ou médicale et recommander des analyses statistiques appropriées.",
+      "Élaborer ou mettre en oeuvre des algorithmes d'analyse de données.",
+      "Déterminer les plans de projet, les échéanciers ou les objectifs techniques pour les aspects statistiques des études de recherche biologique.",
+      "Préparer les données statistiques à inclure dans les rapports aux comités de surveillance des données, aux organismes de réglementation fédéraux, aux gestionnaires ou aux clients.",
+      "Planifier ou diriger des études de recherche en sciences de la vie.",
+      "Préparer des articles pour publication ou présentation lors de conférences professionnelles.",
+      "Surveiller les essais ou les expériences cliniques pour assurer le respect des procédures établies ou vérifier la qualité des données recueillies.",
+      "Rédiger des propositions de recherche ou des demandes de subvention pour les soumettre à des organismes externes.",
+      "Concevoir ou tenir à jour des bases de données biologiques.",
+      "Recueillir des données au moyen d'enquêtes ou d'expériences.",
+      "Appliquer les résultats de recherche ou de simulation pour étendre la théorie biologique ou recommander de nouveaux projets de recherche.",
+      "Élaborer ou utiliser des modèles mathématiques pour suivre l'évolution des phénomènes biologiques, comme la propagation des maladies infectieuses.",
+      "Assigner le travail aux assistants ou programmeurs biostatistiques.",
+      "Analyser les données d'archives, comme les dossiers de naissance, de décès et de maladie.",
+      "Concevoir des enquêtes pour évaluer les problèmes de santé.",
+      "Cours ou séminaires en biostatistique."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "bachelors",
+        "masters",
+        "doctorate"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "team",
+      "office",
+      "hazardous",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 84,
+        "importance": 0.84
+      },
+      "creative": {
+        "target": 64,
+        "importance": 0.64
+      },
+      "communication": {
+        "target": 84,
+        "importance": 0.84
+      },
+      "social": {
+        "target": 47,
+        "importance": 0.47
+      },
+      "leadership": {
+        "target": 53,
+        "importance": 0.53
+      },
+      "practical": {
+        "target": 11,
+        "importance": 0.11
+      },
+      "adaptability": {
+        "target": 78,
+        "importance": 0.78
+      },
+      "technology": {
+        "target": 62,
+        "importance": 0.62
+      },
+      "motivation": {
+        "target": 47,
+        "importance": 0.47
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "experienced"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 64000,
+        "midLevel": 105650,
+        "seniorLevel": 174050,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "15-2041",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes15-2041.htm"
+    }
+  },
+  {
     "id": "food-scientists-and-technologists",
     "domain": "science",
     "contentLanguage": "fr",
@@ -2363,6 +2835,118 @@
     "salarySource": {
       "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
       "url": "https://www.bls.gov/oes/current/oes19-1012.htm"
+    }
+  },
+  {
+    "id": "microbiologists",
+    "domain": "science",
+    "contentLanguage": "fr",
+    "title": "Microbiologistes",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Étudier la croissance, la structure, le développement et d'autres caractéristiques des organismes microscopiques, comme les bactéries, les algues ou les champignons.",
+    "detailedDescription": "Étudier la croissance, la structure, le développement et d'autres caractéristiques des organismes microscopiques, comme les bactéries, les algues ou les champignons. Comprend les microbiologistes médicaux qui étudient la relation entre les organismes et la maladie ou les effets des antibiotiques sur les microorganismes.",
+    "responsibilities": [
+      "Isoler et maintenir les cultures de bactéries ou d'autres microorganismes dans des milieux prescrits ou développés, en contrôlant l'humidité, l'aération, la température et la nutrition.",
+      "Fournir des services de laboratoire aux ministères de la Santé, aux programmes communautaires de santé environnementale et aux médecins qui ont besoin d'information pour le diagnostic et le traitement.",
+      "Surveiller et effectuer des tests sur l'eau, les aliments et l'environnement pour détecter les microorganismes nuisibles ou obtenir de l'information sur les sources de pollution, de contamination ou d'infection.",
+      "Examiner les caractéristiques physiologiques, morphologiques et culturelles, à l'aide d'un microscope, afin d'identifier et de classer les microorganismes dans les échantillons humains, d'eau et d'aliments.",
+      "Superviser les technologues et techniciens biologiques et d'autres scientifiques.",
+      "Utiliser divers équipements spécialisés, comme les microscopes électroniques, les chromatographes liquides à gaz et à haute pression, les unités d'électrophorèse, les thermocycleurs, les trieurs de cellules à fluorescence et les phosphorimageurs.",
+      "Étudier la relation entre les organismes et les maladies, y compris la lutte contre les épidémies et les effets des antibiotiques sur les microorganismes.",
+      "Préparer des rapports et des recommandations techniques en fonction des résultats de la recherche.",
+      "Observer l'action des micro-organismes sur les tissus vivants des plantes, des animaux supérieurs et d'autres micro-organismes, ainsi que sur la matière organique morte.",
+      "Étudier la croissance, la structure, le développement et les caractéristiques générales des bactéries et autres microorganismes pour comprendre leur relation avec la santé humaine, végétale et animale.",
+      "Étudier la structure et la fonction des tissus, cellules, pathogènes et toxines humains, animaux et végétaux.",
+      "Élaborer de nouveaux produits et procédures pour la stérilisation, la préservation de l'approvisionnement alimentaire et pharmaceutique ou la détection de contamination microbienne.",
+      "Effectuer des analyses chimiques de substances comme les acides, les alcools et les enzymes.",
+      "Recherche sur l'utilisation de bactéries et de microorganismes pour développer des vitamines, des antibiotiques, des acides aminés, de l'alcool-grain, des sucres et des polymères."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "vocational",
+        "bachelors",
+        "masters"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "office",
+      "team",
+      "hazardous",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 79,
+        "importance": 0.79
+      },
+      "creative": {
+        "target": 69,
+        "importance": 0.69
+      },
+      "communication": {
+        "target": 80,
+        "importance": 0.8
+      },
+      "social": {
+        "target": 51,
+        "importance": 0.51
+      },
+      "leadership": {
+        "target": 55,
+        "importance": 0.54
+      },
+      "practical": {
+        "target": 36,
+        "importance": 0.36
+      },
+      "adaptability": {
+        "target": 74,
+        "importance": 0.74
+      },
+      "technology": {
+        "target": 45,
+        "importance": 0.45
+      },
+      "motivation": {
+        "target": 47,
+        "importance": 0.47
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "experienced"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 54670,
+        "midLevel": 87990,
+        "seniorLevel": 150000,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "19-1022",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes19-1022.htm"
     }
   },
   {
@@ -2500,7 +3084,43 @@
     ],
     "shortDescription": "Conseiller et assister les étudiants et fournir des services d'orientation scolaire et professionnelle.",
     "detailedDescription": "Conseiller et assister les étudiants et fournir des services d'orientation scolaire et professionnelle.",
-    "responsibilities": [],
+    "responsibilities": [
+      "Tenir des dossiers d'élèves exacts et complets conformément aux lois, aux politiques de district et aux règlements administratifs.",
+      "Conseiller les élèves sur les questions d'éducation, comme la sélection des cours et des programmes, l'horaire et l'inscription, l'adaptation scolaire, l'absentéisme, les habitudes d'études et la planification de carrière.",
+      "Fournir une intervention de crise aux élèves lorsque des situations difficiles se produisent dans les écoles.",
+      "Conseiller les individus ou les groupes pour les aider à comprendre et à surmonter les problèmes personnels, sociaux ou comportementaux qui affectent leur situation éducative ou professionnelle.",
+      "Examiner les transcriptions pour s'assurer que les étudiants satisfont aux exigences d'admission à l'université et rédiger des lettres de recommandation.",
+      "Préparez les élèves à des expériences éducatives ultérieures en les encourageant à explorer les possibilités d'apprentissage et à persévérer dans des tâches difficiles.",
+      "Référez les étudiants aux services de counseling externes.",
+      "Diriger les étudiants vers des programmes d'études en fonction des intérêts, des aptitudes ou des évaluations scolaires.",
+      "Évaluer les capacités, les intérêts et les caractéristiques de la personnalité de l'élève ou de l'individu en utilisant des tests, des dossiers, des entrevues ou des sources professionnelles.",
+      "Fournir aux étudiants de l'information sur des sujets tels que les programmes d'études collégiales et les exigences d'admission, les possibilités d'aide financière, les écoles professionnelles et techniques et les programmes d'apprentissage.",
+      "Mener des entrevues de suivi avec les conseillers pour déterminer si leurs besoins ont été satisfaits.",
+      "Instruisez les personnes aux techniques de perfectionnement professionnel, comme les stratégies de recherche d'emploi et d'application, la rédaction de curriculum vitae et les compétences en entrevue.",
+      "Évaluer les besoins d'aide, comme la réadaptation, l'aide financière ou la formation professionnelle supplémentaire, et orienter les clients vers les services appropriés.",
+      "Planifier et promouvoir des programmes et des événements liés à la carrière et à l'emploi, comme des présentations sur la planification de carrière, des programmes d'expérience de travail, des foires de l'emploi et des ateliers de carrière.",
+      "Assister à des réunions, à des conférences éducatives et à des ateliers de formation et faire partie de comités.",
+      "Enseigner des cours et présenter des séances d'auto-assistance ou d'information sur des sujets liés à l'éducation et à la planification de carrière.",
+      "Planifier et organiser des programmes d'orientation et des conférences de groupe afin de promouvoir l'adaptation des personnes aux nouvelles expériences de la vie, comme commencer un collège.",
+      "Adressez-vous aux groupes communautaires, aux professeurs et aux membres du personnel pour leur expliquer les services de counseling disponibles.",
+      "Préparer des rapports sur les étudiants et les activités requises par l'administration.",
+      "Fournir de l'information aux enseignants et aux membres du personnel qui aident les étudiants ou les diplômés à trouver et à trouver des emplois.",
+      "Collaborer avec les enseignants et les administrateurs à l'élaboration, à l'évaluation et à la révision des programmes scolaires et à la préparation de programmes d'études.",
+      "Planifier, diriger et participer aux activités de recrutement et d'inscription.",
+      "Identifier les cas de violence familiale ou d'autres problèmes familiaux et encourager les étudiants ou les parents à demander une aide supplémentaire aux professionnels de la santé mentale.",
+      "Conférencier avec les parents ou tuteurs, les enseignants, les administrateurs et d'autres professionnels pour discuter des progrès des enfants, résoudre les problèmes comportementaux, académiques et autres, et déterminer les priorités pour les étudiants et leurs besoins en ressources.",
+      "Fournir des services spéciaux tels que des programmes et des cours de prévention de l'alcoolisme et de la toxicomanie qui enseignent aux élèves à gérer les conflits sans recourir à la violence.",
+      "Fournir aux élèves handicapés des appareils fonctionnels, des technologies de soutien et de l'aide pour accéder aux installations, comme les toilettes.",
+      "Établir et appliquer des politiques et des règles administratives régissant le comportement des élèves.",
+      "Superviser, former et diriger le personnel professionnel et les stagiaires.",
+      "Entrevuer les clients pour obtenir de l'information sur les antécédents professionnels, les antécédents scolaires et les objectifs de carrière, et pour cerner les obstacles à l'emploi.",
+      "Compiler et étudier l'information professionnelle, éducative et économique afin d'aider les conseillers à déterminer et à réaliser des objectifs professionnels et éducatifs.",
+      "Établir des contacts avec les employeurs pour créer des possibilités de stage et d'emploi pour les étudiants.",
+      "Établir et superviser des programmes de conseil et de formation des pairs.",
+      "Observer les élèves pendant la classe et jouer des activités pour évaluer le rendement, le comportement, le développement social et la santé physique des élèves.",
+      "Adresser les conseillers qualifiés aux employeurs ou aux services de placement.",
+      "Parrainer des activités extrascolaires, comme les clubs, les organisations étudiantes et les concours universitaires."
+    ],
     "skills": [
       "Esprit critique",
       "Programmation"
@@ -2583,6 +3203,121 @@
     "salarySource": {
       "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
       "url": "https://www.bls.gov/oes/current/oes21-1012.htm"
+    }
+  },
+  {
+    "id": "marriage-and-family-therapists",
+    "domain": "social_education",
+    "contentLanguage": "fr",
+    "title": "Mariage et thérapie familiale",
+    "attribution": [
+      "Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.",
+      "Source : U.S. Bureau of Labor Statistics."
+    ],
+    "shortDescription": "Diagnostiquer et traiter les troubles mentaux et émotionnels, cognitifs, affectifs ou comportementaux, dans le contexte du mariage et des systèmes familiaux.",
+    "detailedDescription": "Diagnostiquer et traiter les troubles mentaux et émotionnels, cognitifs, affectifs ou comportementaux, dans le contexte du mariage et des systèmes familiaux. Appliquer les théories et les techniques des systèmes psychothérapeutiques et familiaux dans la prestation de services aux personnes, aux couples et aux familles afin de traiter ces troubles nerveux et mentaux diagnostiqués.",
+    "responsibilities": [
+      "Posez des questions qui aideront les clients à identifier leurs sentiments et leurs comportements.",
+      "Encourager les individus et les membres de la famille à développer et à utiliser des compétences et des stratégies pour faire face à leurs problèmes de manière constructive.",
+      "Élaborer et mettre en oeuvre des plans de traitement individualisés traitant des problèmes de relations familiales, des comportements destructeurs et d'autres problèmes personnels.",
+      "Tenir des dossiers qui comprennent des activités, des notes d'étape, des évaluations et des recommandations.",
+      "Conseiller les clients sur des préoccupations telles que les relations insatisfaisantes, le divorce et la séparation, l'éducation des enfants, la gestion du foyer ou les difficultés financières.",
+      "Déterminer si les clients doivent être conseillés ou orientés vers d'autres spécialistes dans des domaines comme la médecine, la psychiatrie ou l'aide juridique.",
+      "Superviser les autres conseillers, le personnel des services sociaux et les assistants.",
+      "Conférencier avec d'autres conseillers, médecins et professionnels pour analyser des cas individuels et coordonner les services de counseling.",
+      "Diagnostiquer les troubles mentaux et émotionnels chez les clients.",
+      "Conférencier avec les clients pour élaborer des plans d'activités post-traitement.",
+      "Recueillir de l'information sur les clients en utilisant des techniques telles que des tests, des entrevues, des discussions ou des observations.",
+      "Recueillir des informations auprès des médecins, des écoles, des travailleurs sociaux, des conseillers pour les mineurs, du personnel chargé de l ' application des lois et d ' autres personnes pour faire des recommandations aux tribunaux en vue de régler les différends relatifs à la garde des enfants ou aux visites.",
+      "Fournir des services de counseling et de traitement aux détenus qui participent à des programmes de toxicomanie.",
+      "Offrir une éducation et des consultations publiques à d'autres professionnels ou groupes au sujet des services de counseling, des questions et des méthodes.",
+      "Suivi des résultats des programmes de counselling et des ajustements apportés aux clients pour déterminer l'efficacité des programmes.",
+      "Rédiger des évaluations des parents et des enfants à l ' intention des tribunaux qui statuent sur les cas de divorce et de garde, en témoignant devant les tribunaux si nécessaire.",
+      "Fournir des instructions aux clients sur la façon d'obtenir de l'aide pour les questions juridiques, financières et personnelles.",
+      "Déterminer quels membres de la famille ou d'autres personnes importantes devraient assister aux séances de thérapie de groupe."
+    ],
+    "skills": [
+      "Esprit critique",
+      "Programmation"
+    ],
+    "tools": [],
+    "education": {
+      "educationLevels": [
+        "masters",
+        "doctorate"
+      ],
+      "fields": [],
+      "alternativePaths": []
+    },
+    "workEnvironments": [
+      "team",
+      "office",
+      "hazardous",
+      "field"
+    ],
+    "advantages": [],
+    "challenges": [],
+    "careerPath": [],
+    "internationalOpportunities": [],
+    "dimensions": {
+      "analytical": {
+        "target": 75,
+        "importance": 0.75
+      },
+      "creative": {
+        "target": 84,
+        "importance": 0.84
+      },
+      "communication": {
+        "target": 76,
+        "importance": 0.76
+      },
+      "social": {
+        "target": 89,
+        "importance": 0.89
+      },
+      "leadership": {
+        "target": 62,
+        "importance": 0.62
+      },
+      "practical": {
+        "target": 7,
+        "importance": 0.1
+      },
+      "adaptability": {
+        "target": 87,
+        "importance": 0.87
+      },
+      "technology": {
+        "target": 24,
+        "importance": 0.24
+      },
+      "motivation": {
+        "target": 43,
+        "importance": 0.43
+      }
+    },
+    "compatibleWorkStyles": [],
+    "compatibleExperienceLevels": [
+      "experienced"
+    ],
+    "salaries": [
+      {
+        "countryCode": "US",
+        "currency": "USD",
+        "period": "year",
+        "entryLevel": 44650,
+        "midLevel": 66940,
+        "seniorLevel": 123730,
+        "source": "BLS Occupational Employment and Wage Statistics (OEWS)",
+        "sourceDate": "2025-05-01"
+      }
+    ],
+    "relatedCareers": [],
+    "soc": "21-1013",
+    "salarySource": {
+      "label": "BLS Occupational Employment and Wage Statistics (OEWS)",
+      "url": "https://www.bls.gov/oes/current/oes21-1013.htm"
     }
   },
   {
@@ -3742,7 +4477,8 @@
         "masters"
       ],
       "fields": [],
-      "alternativePaths": []
+      "alternativePaths": [],
+      "notes": "Diplôme Bac+5 (Master) ou Doctorat en Data Science, Statistiques, Mathématiques appliquées, Informatique ou domaine quantitatif connexe. Les formations spécialisées (bootcamps Data Science, certifications universitaires) peuvent compléter un profil mais ne remplacent pas toujours une formation académique approfondie pour les rôles de recherche."
     },
     "workEnvironments": [
       "office",
@@ -5395,7 +6131,8 @@
         "masters"
       ],
       "fields": [],
-      "alternativePaths": []
+      "alternativePaths": [],
+      "notes": "Un diplôme en informatique, génie logiciel ou équivalent est courant (Bac+3 à Bac+5). Les parcours en autoformation, bootcamps intensifs et projets personnels sont de plus en plus reconnus par les employeurs, notamment pour les profils de reconversion."
     },
     "workEnvironments": [
       "team",
