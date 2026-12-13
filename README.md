@@ -8,7 +8,7 @@ Contenu :
 - `catalog/v1/manifest.json` : version, generated_at, count, sha256
 - `ATTRIBUTION.md` : attribution des sources declarees par les fiches
 
-Derniere publication : version 11, 61 carrieres, genere le 2026-12-11T14:09:40.438Z.
+Derniere publication : version 12, 61 carrieres, genere le 2026-12-13T14:39:32.395Z.
 
 Verification : le sha256 des octets UTF-8 de `careers.json` doit egaler le
 champ `sha256` du manifeste. Une baisse de plus de 30 % du nombre de
