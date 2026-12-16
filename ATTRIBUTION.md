@@ -7,4 +7,4 @@ dedoublonne) :
 - Contient des informations issues de la base de donnees O*NET 31.0 du U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), utilisees sous licence CC BY 4.0. O*NET(R) est une marque de USDOL/ETA. CareerMatch a modifie tout ou partie de ces informations ; USDOL/ETA n'a ni approuve, ni valide, ni teste ces modifications.
 - Source : U.S. Bureau of Labor Statistics.
 
-Derniere publication : version 12, 61 carrieres, genere le 2026-12-13T14:39:32.395Z.
+Derniere publication : version 13, 63 carrieres, genere le 2026-12-16T11:26:45.696Z.
